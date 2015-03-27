@@ -1,0 +1,1 @@
+©2015 Kyoto University Mechatronics Laboratory, SHINOBI Teleoperation Team (GPL v3)
