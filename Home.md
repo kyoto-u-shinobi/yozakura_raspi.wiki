@@ -1,3 +1,3 @@
-Welcome to the Kaginawa wiki!
+Welcome to the Yozakura wiki!
 
 What should we add?
